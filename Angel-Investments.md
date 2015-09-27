@@ -1,5 +1,5 @@
-### Most Angel Investors only invest in Seed Stage.
-### Fact: A lot of angel investors have started investing in Post Seed Stage companies more frequently since 2007.
+#### Most Angel Investors only invest in Seed Stage.
+#### Fact: A lot of angel investors have started investing in Post Seed Stage companies more frequently since 2007.
 
 People always have the misconception that angel investors only invest in Seed Stage. Well, it is not entirely untrue. In the past, Angel investments usually came in when startups could not raise enough money from family and friends or bootstrap anymore, but they were still not ready to raise a larger amount from venture capitalists (We will refer to VCs here). Angel investments tended to be smaller, because unlike VCs, angel investors managed their own funds, and they did not have multiple investors behind to support them.
 However, the Angel Investments scene has changed tremendously over the past few years. Let’s take a look at the graphs below:
