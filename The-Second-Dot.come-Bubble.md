@@ -1,6 +1,6 @@
-### Dot.com bubble might happen again soon because more VCs are emerging and companies go public even though they are not ready.
+#### Dot.com bubble might happen again soon because more VCs are emerging and companies go public even though they are not ready.
 
-### Fact: There was not a dramatic growth in the size of VC industry and it actually takes longer for companies to go IPO than we assumed.
+#### Fact: There was not a dramatic growth in the size of VC industry and it actually takes longer for companies to go IPO than we assumed.
 
 It would be helpful if we looked a few metrics in order to understand the performance of the VC industry right now.
 
