@@ -1,4 +1,4 @@
-### Software is the sexiest sector in the startup community right now.
+#### Software is the sexiest sector in the startup community right now.
 
 This is actually correct. In terms of sector, the Software industry has been running ahead in the race for more than a decade. In 2013, the total number of venture-backed investments in Software was 11,020, which represented 37% of the total VC investments (29,545) that year. There was also a 29% increase in the number compared with the year before. Software has always been a growing industry, and it reached its peak during the dot.com bubble in 2000. With the emerging trends of Cloud Computing and Big Data, more and more companies are providing platform focused products, such as PaaS, IaaS, SaaS and so on.
 ￼￼
