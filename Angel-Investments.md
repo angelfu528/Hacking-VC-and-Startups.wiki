@@ -10,5 +10,5 @@ There has been a steady growth in the number of active Angel Investors since aro
 
 ![Angel Investments by Stage](https://41.media.tumblr.com/a87b732d52717e1f9befda6c6d9d0530/tumblr_nvbbrpVVTv1u21njvo2_1280.png)
 
-Since there are more and more active Angel Investors, they are not necessarily limited to pure Seed Stage investments. According to the Center for Venture Reach, there have been more Post Seed angel investments since around 2007, and by the end of 2013, 60% of the angel investments were actually Post Seed, while 40% were Seed investments. Since there are more and more active Angel Investors, they are not necessarily limited to pure Seed Stage investments. According to the Center for Venture Reach, there have been more Post Seed angel investments since around 2007, and by the end of 2013, 60% of the angel investments were actually Post Seed, while 40% were Seed investments.
+Since there are more and more active Angel Investors, they are not necessarily limited to pure Seed Stage investments. According to the Center for Venture Reach, there have been more Post Seed angel investments since around 2007, and by the end of 2013, 60% of the angel investments were actually Post Seed, while 40% were Seed investments.
 
